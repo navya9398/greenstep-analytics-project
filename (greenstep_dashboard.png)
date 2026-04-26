@@ -1,0 +1,55 @@
+# 📊 Greenstep Analytics – Business Data Analysis Project
+
+## 📌 Project Overview
+This project focuses on analyzing business data to understand sales performance, customer behavior, and revenue trends. The goal is to extract meaningful insights and support data-driven decision-making.
+
+---
+
+## 🛠️ Tools & Technologies
+- Excel  
+- Python (Pandas, NumPy)  
+- Power BI  
+
+---
+
+## 📂 Dataset
+The dataset includes:
+- Sales data  
+- Product categories  
+- Customer information  
+- Regional performance  
+
+---
+
+## 📊 Dashboard Preview
+![Greenstep Dashboard](images/greenstep_dashboard.png)
+
+---
+
+## 🔍 Key Analysis Performed
+- Data cleaning and preprocessing  
+- Exploratory Data Analysis (EDA)  
+- Sales and revenue trend analysis  
+- KPI tracking and performance evaluation  
+- Data visualization using dashboards  
+
+---
+
+## 📈 Key Insights
+- Revenue increased by 15.6% compared to last year  
+- Technology category generated the highest revenue  
+- West region performed better than other regions  
+- Profit margin improved compared to previous year  
+- Customer growth observed across all regions  
+
+---
+
+## 🎯 Conclusion
+This project demonstrates how data analysis and visualization can be used to understand business performance and support decision-making.
+
+---
+
+## 🚀 Future Improvements
+- Add SQL-based analysis  
+- Improve dashboard interactivity  
+- Use real-time datasets  
